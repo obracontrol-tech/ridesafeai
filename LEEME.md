@@ -1,7 +1,7 @@
 # ridesafeia.es — web renovada (septiembre 2026)
 
 Mismos colores y estilo que la app RideSafe IA (azul marino + lima, letra Plus Jakarta Sans).
-Contenido actualizado a la versión 4.3 de la app. Castellano y catalán (botón ES/CA).
+Contenido actualizado a la versión 5.90 de la app (noviembre 2026: e-bike Shimano, lluvia y niebla, volver a casa, enviar rutas con enlace, «Oye bici» como Alexa, pantalla horizontal). Castellano y catalán (botón ES/CA).
 
 ## Qué subir al repositorio `ridesafeai`
 - `index.html` (sustituye al anterior)
